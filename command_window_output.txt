@@ -1,0 +1,27 @@
+Loaded hum_audio.wav: 10.0 s, fs = 44100 Hz
+
+(a) Notch at 50 Hz, Q = 30, bandwidth = 1.67 Hz
+    b = [0.999881  -1.999712  0.999881]
+    a = [1.000000  -1.999712  0.999763]
+
+(b) Max difference from filter(): 5.57e-13 (should be ~0)
+
+(d) Measured reduction at 50 Hz (from spectra): 47.0 dB
+    Filter gain at 50 Hz: -Inf dB (theory: -Inf, zero on unit circle)
+    Gain at   40 Hz      : -0.024 dB
+    Gain at   45 Hz      : -0.107 dB
+    Gain at   55 Hz      : -0.130 dB
+    Gain at   60 Hz      : -0.036 dB
+    Gain at  100 Hz      : -0.002 dB
+    Gain at  500 Hz      : -0.000 dB
+    Gain at 1000 Hz      : -0.000 dB
+    Mean change in speech band (200 Hz-4 kHz): -0.0000 dB
+
+(e) Effect of Q
+    Q =  5 -> -3 dB bandwidth = 10.02 Hz (theory 10.00 Hz), gain at 45 Hz = -2.78 dB
+    Q = 10 -> -3 dB bandwidth = 5.01 Hz (theory 5.00 Hz), gain at 45 Hz = -0.88 dB
+    Q = 30 -> -3 dB bandwidth = 1.67 Hz (theory 1.67 Hz), gain at 45 Hz = -0.11 dB
+    Q = 60 -> -3 dB bandwidth = 0.83 Hz (theory 0.83 Hz), gain at 45 Hz = -0.03 dB
+
+Playing original, then filtered...
+Saved filtered_audio.wav
